@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<nav>
+  <a href="home page.html">Home</a>
+            <a href="About-me.html">About Me</a>
+            <a href="skills.html">skills</a>
+            <a href="Resume.html">Resume</a>
+            <a href="contact-me.html">contact Me</a>
+        </nav>
+<body class="bg-gray-50 text-gray-800">
+
+  <div class="min-h-screen py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+
+      <!-- Header -->
+      <section class="text-center mb-12">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Resume</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+          Professional background, experience, and qualifications in ICT support Technician.
+        </p>
+        <button 
+          onclick="downloadCV()"
+          class="inline-flex items-center px-6 py-3 rounded-2xl shadow-md bg-blue-600 text-white font-medium hover:bg-blue-700 transition"
+        >
+          <i data-lucide="download" class="mr-2 w-5 h-5"></i>
+          Download Full CV
+        </button>
+        <button 
+          onclick="downloadCertificate()"
+          class="inline-flex items-center px-6 py-3 rounded-2xl shadow-md bg-blue-600 text-white font-medium hover:bg-blue-700 transition"
+        >
+          <i data-lucide="download" class="mr-2 w-5 h-5"></i>
+          Download Soft Skill Certificate
+        </button>
+      </section>
+
+      <!-- Contact Info -->
+      <section class="p-6 bg-white rounded-2xl shadow mb-12">
+        <h2 class="text-2xl font-bold mb-6 flex items-center">
+          <i data-lucide="phone" class="mr-3 w-6 h-6 text-blue-600"></i>
+          Contact Information
+        </h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="flex items-center">
+            <i data-lucide="map-pin" class="w-5 h-5 text-blue-600 mr-3"></i>
+            <div>
+              <p class="font-medium">Location</p>
+              <p class="text-gray-600">Nakuru, Kenya</p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <i data-lucide="phone" class="w-5 h-5 text-blue-600 mr-3"></i>
+            <div>
+              <p class="font-medium">Phone</p>
+              <p class="text-gray-600">+254 720 467 7843</p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <i data-lucide="mail" class="w-5 h-5 text-blue-600 mr-3"></i>
+            <div>
+              <p class="font-medium">Email</p>
+              <p class="text-gray-600">ndochadan@email.com</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Experience -->
+      <section class="mb-12">
+        <h2 class="text-3xl font-bold mb-8 flex items-center">
+          <i data-lucide="briefcase" class="mr-3 w-7 h-7 text-blue-600"></i>
+          Professional Experience
+        </h2>
+
+        <!-- Example Job -->
+        <div class="p-6 bg-white rounded-2xl shadow border-l-4 border-blue-600 mb-6">
+          <div class="flex flex-col md:flex-row md:justify-between mb-4">
+            <div>
+              <h3 class="text-xl font-bold">ICT Support Technician (Atachee)</h3>
+              <p class="text-lg text-gray-700">Disaster and recue cennter</p>
+            </div>
+            <div class="text-right">
+              <p class="text-blue-600 font-medium flex items-center justify-end">
+                <i data-lucide="calendar" class="w-4 h-4 mr-1"></i>03/01/2025 - 31/03/2025
+              </p>
+              <p class="text-gray-600 flex items-center justify-end">
+                <i data-lucide="map-pin" class="w-4 h-4 mr-1"></i>Nakuru, Kenya
+              </p>
+            </div>
+          </div>
+          <ul class="space-y-2 text-gray-600">
+            <li class="flex items-start"><span class="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3"></span>Lead technical support team serving 50+ users</li>
+            <li class="flex items-start"><span class="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3"></span>Implement and maintain network infrastructure</li>
+            <li class="flex items-start"><span class="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3"></span>Set up hardware (computers, printers, routers) and software (operating systems, applications)</li>
+            <li class="flex items-start"><span class="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3"></span>Apply updates, antivirus tools, and firewalls to protect systems from threats.</li>
+          </ul>
+        </div>
+
+        <!-- Add other jobs in same format -->
+      </section>
+
+      <!-- Education -->
+      <section class="mb-12">
+        <h2 class="text-3xl font-bold mb-8 flex items-center">
+          <i data-lucide="graduation-cap" class="mr-3 w-7 h-7 text-blue-600"></i>
+          Education
+        </h2>
+        <div class="p-6 bg-white rounded-2xl shadow border-l-4 border-green-500 mb-6">
+          <h3 class="text-xl font-bold">Certificate in ICT</h3>
+          <p class="text-lg text-gray-700">NYS Vocational Training Institute</p>
+          <p class="text-blue-600 font-medium">Grade: Proficient</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="mb-12">
+        <h2 class="text-3xl font-bold mb-8">Core Skills & Competencies</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="p-6 bg-white rounded-2xl shadow">
+            <h3 class="text-xl font-bold text-blue-600 mb-6">Technical Skills</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Teach staff how to use new systems effectively.</li>
+              <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Diagnose and fix system problems remotely or in person.</li>
+            </ul>
+          </div>
+          <div class="p-6 bg-white rounded-2xl shadow">
+            <h3 class="text-xl font-bold text-green-600 mb-6">Soft Skills</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li class="flex items-center"><span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>Problem-solving & Analytical Thinking</li>
+              <li class="flex items-center"><span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>Team Leadership & Collaboration</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action -->
+      <section class="text-center">
+        <div class="p-10 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl text-white">
+          <h3 class="text-2xl font-bold mb-4">Interested in Working Together?</h3>
+          <p class="mb-6">Let's discuss how my skills and experience can benefit your organization.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <button onclick="downloadCV()" class="inline-flex items-center px-6 py-3 rounded-2xl shadow-md bg-white text-blue-600 font-medium hover:bg-gray-100 transition">
+              <i data-lucide="download" class="mr-2 w-5 h-5"></i>
+              Download Full CV
+            </button>
+            <a href="contact-me.html" class="inline-flex items-center px-6 py-3 rounded-2xl border border-white font-medium hover:bg-white hover:text-blue-600 transition">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script>
+    function downloadCV() {
+      const link = document.createElement('a');
+      link.href = "Therenja.CV.pdf"; // update with actual CV file
+      link.download = 'Therenja.CV.pdf';
+      link.click();
+    }
+    lucide.createIcons();
+  </script>
+  <script>
+    function downloadCertificate() {
+      const link = document.createElement('a');
+      link.href = "Soft Skills.pdf"; // update with actual CV file
+      link.click();
+    }
+    lucide.createIcons();
+  </script>
+<style>
+  nav {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            margin: 0 10px;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+            border-radius: 5px;
+        }
+</style>
+</body>
+</html>

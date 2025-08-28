@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technical Skills</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    .card-elegant {
+      @apply bg-white shadow-md rounded-xl p-6 transition-all duration-300;
+    }
+    .card-gradient {
+      @apply bg-white shadow-lg rounded-2xl p-8 transition-all duration-300;
+    }
+    nav {
+      background-color: #34495e;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      margin: 0 10px;
+    }
+    nav a:hover {
+      background-color: #1abc9c;
+      border-radius: 5px;
+    }
+  </style>
+  <nav>
+    <a href="home page.html">Home</a>
+    <a href="About-me.html">About Me</a>
+    <a href="skills.html">skills</a>
+    <a href="Resume.html">Resume</a>
+    <a href="contact-me.html">contact Me</a>
+  </nav>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <div class="min-h-screen py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Hero -->
+      <section class="text-center mb-20">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Technical Skills</h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          A comprehensive overview of my technical expertise, Core Competencies and Specialization Areas in order
+          to deliver exceptional ICT support services.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section class="mb-20">
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Core Competencies</h2>
+        <div id="skills-grid" class="grid md:grid-cols-2 gap-8"></div>
+      </section>
+
+      <!-- Specializations -->
+      <section>
+        <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Specialization Areas</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="card-gradient text-center">
+            <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="network" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Network Infrastructure</h3>
+            <p class="text-gray-600 mb-6">Design, implementation, and maintenance of robust network systems 
+              including LAN/WAN setup, routing, and switching configurations.</p>
+          </div>
+          <div class="card-gradient text-center">
+            <div class="w-16 h-16 bg-red-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="shield" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">Computer Security</h3>
+            <p class="text-gray-600 mb-6">Comprehensive security solutions including threat assessment, 
+              vulnerability management, and implementation of security protocols.</p>
+          </div>
+          <div class="card-gradient text-center">
+            <div class="w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <i data-lucide="server" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-4">System Administration</h3>
+            <p class="text-gray-600 mb-6">Expert management of server environments, virtualization platforms, 
+              and enterprise-level system configurations across multiple platforms.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    // Skills data
+    const skills = [
+      { name: 'Windows Administration', level: 90, icon: 'monitor' },
+      { name: 'Network Configuration', level: 85, icon: 'network' },
+      { name: 'Training Users/Staff', level: 80, icon: 'shield' },
+      { name: 'Operating System', level: 75, icon: 'terminal' },
+      { name: 'Troubleshooting issues', level: 70, icon: 'database' },
+      { name: 'Maintaining Security', level: 75, icon: 'cloud' },
+      { name: 'User Support', level: 80, icon: 'smartphone' }
+    ];
+
+    // Render skills
+    const skillsGrid = document.getElementById('skills-grid');
+    skills.forEach((s, i) => {
+      const card = document.createElement('div');
+      card.className = 'card-elegant skill-bar';
+      card.dataset.index = i;
+      card.innerHTML = `
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4">
+            <i data-lucide="${s.icon}" class="w-6 h-6 text-white"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold">${s.name}</h3>
+            <span class="text-blue-600 font-medium">${s.level}%</span>
+          </div>
+        </div>
+        <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+          <div class="h-full bg-blue-500 rounded-full transition-all duration-1000 ease-out" style="width:0%"></div>
+        </div>
+      `;
+      skillsGrid.appendChild(card);
+    });
+
+    // Animate skill bars
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const bar = entry.target.querySelector('.h-full');
+          const level = skills[entry.target.dataset.index].level;
+          bar.style.width = level + '%';
+        }
+      });
+    }, { threshold: 0.3 });
+
+    document.querySelectorAll('.skill-bar').forEach(el => observer.observe(el));
+
+    // Initialize icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>

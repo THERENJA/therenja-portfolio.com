@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICT Support Technician Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url(img7.jpg.jpg) center/cover no-repeat;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(245, 245, 245, 0.95), rgba(245, 245, 245, 0.8), rgba(245, 245, 245, 0.6));
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 2rem;
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span.gradient {
+      background: linear-gradient(to right, #2e8b57, #8b4513);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #555;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-hero, .btn-outline {
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn-hero {
+      background-color: #2e8b57;
+      color: white;
+    }
+
+    .btn-hero:hover {
+      background-color: #246b45;
+    }
+
+    .btn-outline {
+      border: 2px solid #2e8b57;
+      color: #2e8b57;
+    }
+
+    .btn-outline:hover {
+      background-color: #2e8b57;
+      color: white;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: bounce 2s infinite;
+      font-size: 2rem;
+      color: #888;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* Services Section */
+    .services {
+      padding: 5rem 2rem;
+      background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .services p {
+      font-size: 1.2rem;
+      margin-bottom: 3rem;
+      color: #666;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: scale(1.05);
+    }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #2e8b57;
+    }
+
+    .service-title {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-desc {
+      color: #555;
+    }
+
+    /* CTA Section */
+    .cta {
+      padding: 5rem 2rem;
+      background: linear-gradient(to right, #2e8b57, #8b4513);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta .btn-group a {
+      background-color: white;
+      color: #2e8b57;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .cta .btn-group a:hover {
+      background-color: #f0f0f0;
+    }
+    nav {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            margin: 0 10px;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+            border-radius: 5px;
+        }
+  </style>
+</head>
+<body>
+   <nav>
+            <a href="About-me.html">About Me</a>
+            <a href="skills.html">skills</a>
+            <a href="Resume.html">Resume</a>
+            <a href="contact-me.html">contact Me</a>
+        </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Hello, I'm Daniel Ndung'u Therenja an<br><span class="gradient" id="typing-text"></span><span class="cursor">|</span></h1>
+      <p>Passionate about technology and dedicated to providing reliable ICT support solutions. Specializing in network configuration, system administration, and Computer Security.</p>
+      <div class="btn-group">
+        <a href="contact-me.html" class="btn-hero">Get In Touch →</a>
+        <a href="Therenja.CV.pdf" class="btn-outline">↓ Download CV</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">⌄</div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>My Expertise</h2>
+    <p>Delivering comprehensive ICT solutions with focus on reliability, security, and performance.</p>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-icon">🖥️</div>
+        <div class="service-title">System Administration</div>
+        <div class="service-desc">OS installation, configuration, and maintenance across Windows.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <div class="service-title">Network Configuration</div>
+        <div class="service-desc">Router setup, network troubleshooting, and infrastructure management for optimal connectivity.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <div class="service-title">Computer Security</div>
+        <div class="service-desc">Security audits, threat assessment, and implementation of protective measures.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <h2>Ready to Work Together?</h2>
+    <p>Let's discuss how I can help solve your ICT challenges and improve your technology infrastructure.</p>
+    <div class="btn-group">
+      <a href="contact-me.html">Start a Project →</a>
+      <a href="About-me.html">Learn More About Me</a>
+    </div>
+  </section>
+
+  <!-- Typing Animation Script -->
+  <script>
+    const fullText = 'ICT Support Technician';
+    const typingElement = document.getElementById('typing-text');
+    let index = 0;
+
+    const typeWriter = setInterval(() => {
+      if (index <= fullText.length) {
+        typingElement.textContent = fullText.slice(0, index);
+        index++;
+      } else {
+        clearInterval(typeWriter);
+      }
+    }, 100);
+  </script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<nav>
+    <a href="home page.html">Home</a>
+            <a href="About-me.html">About Me</a>
+            <a href="skills.html">skills</a>
+            <a href="Resume.html">Resume</a>
+            <a href="contact-me.html">contact Me</a>
+        </nav>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed top-5 right-5 bg-green-500 text-white px-4 py-2 rounded shadow-lg"></div>
+
+  <div class="min-h-screen py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Hero Section -->
+      <section class="text-center mb-16">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Get In Touch</h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Ready to discuss your ICT needs? I'm here to help with technical support, 
+          network solutions, and Computer Security implementation. Let's connect!
+        </p>
+      </section>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+
+        <!-- Contact Form -->
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h2 class="text-3xl font-bold mb-6 flex items-center">
+            <i data-lucide="send" class="w-7 h-7 text-blue-600 mr-3"></i>
+            Send a Message
+          </h2>
+          
+          <form id="contactForm" class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label for="name" class="block text-sm font-medium mb-2">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your full name"
+                  class="w-full pl-3 pr-3 py-2 border rounded-lg focus:ring focus:ring-blue-300"/>
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium mb-2">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="your.email@example.com"
+                  class="w-full pl-3 pr-3 py-2 border rounded-lg focus:ring focus:ring-blue-300"/>
+              </div>
+            </div>
+            
+            <div>
+              <label for="subject" class="block text-sm font-medium mb-2">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="What's this about?"
+                class="w-full pl-3 pr-3 py-2 border rounded-lg focus:ring focus:ring-blue-300"/>
+            </div>
+            
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2">Message</label>
+              <textarea id="message" name="message" rows="6" required
+                placeholder="Tell me about your project or technical needs..."
+                class="w-full pl-3 pr-3 py-2 border rounded-lg focus:ring focus:ring-blue-300"></textarea>
+            </div>
+            
+            <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700 transition">
+              <i data-lucide="send" class="inline-block w-5 h-5 mr-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="space-y-8">
+
+          <!-- Contact Details -->
+          <div class="bg-white p-8 rounded-2xl shadow">
+            <h2 class="text-3xl font-bold mb-6">Contact Information</h2>
+            <div class="space-y-6">
+              <a href="tel:+254720467843" class="flex items-center p-4 bg-gray-100 rounded-lg hover:bg-gray-200">
+                <i data-lucide="phone" class="w-6 h-6 text-blue-600 mr-4"></i>
+                <div>
+                  <p class="font-medium">Phone</p>
+                  <p class="text-gray-600">+254 720 467 843</p>
+                </div>
+              </a>
+              <a href="ndochadan@gmail.com" class="flex items-center p-4 bg-gray-100 rounded-lg hover:bg-gray-200">
+                <i data-lucide="mail" class="w-6 h-6 text-blue-600 mr-4"></i>
+                <div>
+                  <p class="font-medium">Email</p>
+                  <p class="text-gray-600">ndochadan@gmail.com</p>
+                </div>
+              </a>
+              <a href="https://maps.google.com?q=Nakuru,Kenya" target="_blank" class="flex items-center p-4 bg-gray-100 rounded-lg hover:bg-gray-200">
+                <i data-lucide="map-pin" class="w-6 h-6 text-blue-600 mr-4"></i>
+                <div>
+                  <p class="font-medium">Location</p>
+                  <p class="text-gray-600">Nakuru, Kenya</p>
+                </div>
+              </a>
+              <a href="https://wa.me/254720467843" target="_blank" class="flex items-center p-4 bg-gray-100 rounded-lg hover:bg-gray-200">
+                <i data-lucide="message-square" class="w-6 h-6 text-green-600 mr-4"></i>
+                <div>
+                  <p class="font-medium">WhatsApp</p>
+                  <p class="text-gray-600">+254 720 467 843</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="bg-white p-8 rounded-2xl shadow">
+            <h3 class="text-2xl font-bold mb-4 flex items-center">
+              <i data-lucide="map-pin" class="mr-3 w-6 h-6 text-blue-600"></i>
+              Location
+            </h3>
+            <div class="h-64 rounded-lg overflow-hidden">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127842.84158045067!2d36.02095!3d-0.28397" 
+                width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="bg-white p-8 rounded-2xl shadow">
+            <h3 class="text-2xl font-bold mb-6">Connect With Me</h3>
+            <div class="grid grid-cols-2 gap-4">
+              <a href="https://www.instagram.com/mr.therenja?igsh=MXh4eWFrZjAxMm05cg==" target="_blank" class="bg-blue-600 text-white p-4 rounded-lg text-center hover:opacity-90">Instagram</a>
+              <a href="https://x.com/DTherenja?t=bpdFGsxK3AJY0gRd4aPz2Q&s=08" target="_blank" class="bg-sky-500 text-white p-4 rounded-lg text-center hover:opacity-90">Twitter</a>
+              <a href="https://github.com/THERENJA" target="_blank" class="bg-gray-800 text-white p-4 rounded-lg text-center hover:opacity-90">GitHub</a>
+              <a href="https://wa.me/254720467843" target="_blank" class="bg-green-500 text-white p-4 rounded-lg text-center hover:opacity-90">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <section class="mt-20">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+          <p class="text-xl text-gray-600">Common questions about my ICT support services</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">What areas do you serve?</h3>
+            <p class="text-gray-600">I'm based in Nakuru, Kenya, and provide services throughout the region. Remote support is also available.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Do you provide emergency support?</h3>
+            <p class="text-gray-600">Yes! I offer 24/7 emergency support for critical systems. Contact me via WhatsApp for immediate assistance.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">What's your response time?</h3>
+            <p class="text-gray-600">I aim to respond to all inquiries within 2 hours during business hours and within 24 hours for non-urgent matters.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-3">Do you work with small businesses?</h3>
+            <p class="text-gray-600">Absolutely! I work with businesses of all sizes. Every client receives personalized attention.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    const form = document.getElementById("contactForm");
+    const toast = document.getElementById("toast");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      toast.innerText = "Message sent successfully! I'll get back to you soon.";
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 3000);
+      form.reset();
+    });
+  </script>
+  <style>
+    nav {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            margin: 0 10px;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+            border-radius: 5px;
+        }
+  </style>
+</body>
+</html>
